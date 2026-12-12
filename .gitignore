@@ -1,0 +1,18 @@
+# Arquivos gerados na compilação.
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+
+# Chave de assinatura: nunca vai para o repositório.
+chaves/
+*.jks
+*.p12
+*.keystore
+
+# Instaladores: vão só na seção Releases.
+*.apk
+*.aab
+*.idsig

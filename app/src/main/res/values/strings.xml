@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lucas Antonio Ferreira de Oliveira. SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="app_name">Localizador</string>
+    <string name="titulo_mapas">Mapas offline</string>
+
+    <string name="botao_localizacao">Localização</string>
+    <string name="botao_mapas">Mapas offline</string>
+
+    <string name="resultado_inicial">Nenhuma localização buscada ainda. Use o botão Localização.</string>
+
+    <string name="texto_autor">Este aplicativo foi idealizado e criado por Lucas Antonio, usuário de bengala e cão-guia, e foi pensado para fornecer informações rápidas de onde você está.</string>
+
+
+    <string name="creditos">Dados de ruas e cruzamentos: OpenStreetMap e seus colaboradores, disponíveis sob a licença Open Database License, ODbL. Extratos por estado distribuídos pela OpenStreetMap France.\nInclui a biblioteca padrão do Kotlin, da JetBrains, sob a Apache License, versão 2.0.</string>
+
+    <string name="animais">Se este aplicativo é útil para você, peço que ajude os animais. Não maltrate. Não seja indiferente à dor deles. Dê alimento aos animais abandonados, apoie os abrigos, doe um saco de ração, adote com amor e pratique a guarda responsável. Eles são nossos irmãos.</string>
+
+    <string name="mapas_estado_inicial">Carregando a lista de estados.</string>
+    <string name="mapas_titulo_lista">Estados</string>
+
+    <string name="botao_encerrar">Encerrar aplicativo</string>
+    <string name="estado_baixar">Baixar mapa</string>
+    <string name="estado_cancelar">Cancelar montagem</string>
+    <string name="estado_remover">Remover mapa</string>
+
+    <string name="mapas_explicacao">Sem mapa baixado, e com internet, o aplicativo diz a rua e o número. Com o mapa baixado, ele diz também a esquina e tudo o que está ao redor, com a distância de cada coisa, e passa a funcionar sem internet. O número da porta continua precisando de conexão.</string>
+</resources>

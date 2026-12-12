@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lucas Antonio Ferreira de Oliveira. SPDX-License-Identifier: GPL-3.0-or-later -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/campoSituacao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:textSize="20sp"
+            android:focusable="true"
+            android:accessibilityHeading="true"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/campoAndamento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:textSize="20sp"
+            android:focusable="true"
+            android:importantForAccessibility="yes"
+            android:accessibilityLiveRegion="assertive"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/explicacao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:textSize="17sp"
+            android:focusable="true"
+            android:text="@string/mapas_explicacao" />
+
+        <Button
+            android:id="@+id/botaoBaixar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:minHeight="72dp"
+            android:textSize="22sp"
+            android:text="@string/estado_baixar" />
+
+        <Button
+            android:id="@+id/botaoCancelar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:minHeight="72dp"
+            android:textSize="22sp"
+            android:visibility="gone"
+            android:text="@string/estado_cancelar" />
+
+        <Button
+            android:id="@+id/botaoRemover"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:minHeight="72dp"
+            android:textSize="22sp"
+            android:visibility="gone"
+            android:text="@string/estado_remover" />
+
+    </LinearLayout>
+</ScrollView>

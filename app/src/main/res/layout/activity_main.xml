@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lucas Antonio Ferreira de Oliveira. SPDX-License-Identifier: GPL-3.0-or-later -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/botaoLocalizacao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="72dp"
+            android:textSize="22sp"
+            android:text="@string/botao_localizacao" />
+
+        <TextView
+            android:id="@+id/campoResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="12dp"
+            android:textSize="20sp"
+            android:focusable="true"
+            android:importantForAccessibility="yes"
+            android:accessibilityLiveRegion="assertive"
+            android:text="@string/resultado_inicial" />
+
+        <Button
+            android:id="@+id/botaoMapas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:minHeight="72dp"
+            android:textSize="22sp"
+            android:text="@string/botao_mapas" />
+
+        <Button
+            android:id="@+id/botaoEncerrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:minHeight="72dp"
+            android:textSize="22sp"
+            android:text="@string/botao_encerrar" />
+
+        <TextView
+            android:id="@+id/textoAutor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:padding="12dp"
+            android:textSize="17sp"
+            android:focusable="true"
+            android:text="@string/texto_autor" />
+
+        <TextView
+            android:id="@+id/campoAviso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:focusable="false"
+            android:importantForAccessibility="yes"
+            android:accessibilityLiveRegion="polite"
+            android:text="" />
+
+        <TextView
+            android:id="@+id/creditos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:textSize="15sp"
+            android:focusable="true"
+            android:text="@string/creditos" />
+
+        <TextView
+            android:id="@+id/animais"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:textSize="15sp"
+            android:focusable="true"
+            android:text="@string/animais" />
+
+    </LinearLayout>
+</ScrollView>
